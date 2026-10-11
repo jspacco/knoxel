@@ -200,10 +200,10 @@ export function Panel(props: PanelProps) {
               <dd>toggle first-person / orbit</dd>
               <dt>IJKL (or arrow keys)</dt>
               <dd>move the turtle</dd>
-              <dt>N / M (or Page Down / Up)</dt>
-              <dd>turtle down / up</dd>
-              <dt>U / O</dt>
-              <dd>rotate the turtle</dd>
+              <dt>U / O (or Page Up / Down)</dt>
+              <dd>raise / lower turtle</dd>
+              <dt>N / M</dt>
+              <dd>rotate the turtle (left / right)</dd>
             </dl>
           </details>
         </section>

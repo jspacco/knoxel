@@ -320,11 +320,11 @@ export function useTurtle(options: UseTurtleOptions): UseTurtleResult {
     [applyManual],
   )
 
-  // IJKL to move (with Arrow keys as an alternative), U/O to rotate, N/M for
-  // down/up (with Page Down/Up as an alternative). Deliberately disjoint from
-  // the camera's WASD/Q/E/Space/Shift so flying the camera and driving the
-  // turtle never fight over the same key (design.md section 13). nudge()/
-  // rotate() already no-op outside idle/done, so this listener doesn't need
+  // IJKL to move (with Arrow keys as an alternative), U/O to raise/lower
+  // (with Page Up/Down as an alternative), N/M to rotate (N left, M right).
+  // Deliberately disjoint from the camera's WASD/Q/E/Space/Shift so flying the camera
+  // and driving the turtle never fight over the same key (design.md section 13).
+  // nudge()/rotate() already no-op outside idle/done, so this listener doesn't need
   // its own run-state guard.
   useEffect(() => {
     const handleKeyDown = (event: KeyboardEvent) => {
@@ -347,17 +347,17 @@ export function useTurtle(options: UseTurtleOptions): UseTurtleResult {
           nudge('right')
           break
         case 'PageUp':
-        case 'KeyM':
+        case 'KeyU':
           nudge('up')
           break
         case 'PageDown':
-        case 'KeyN':
+        case 'KeyO':
           nudge('down')
           break
-        case 'KeyU':
+        case 'KeyN':
           rotate('left')
           break
-        case 'KeyO':
+        case 'KeyM':
           rotate('right')
           break
         default:
