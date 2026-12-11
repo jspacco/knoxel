@@ -177,7 +177,7 @@ public abstract class AbstractTerp {
     }
 
     public void down(int num) {
-        move(TerpCommand.UP, num);
+        move(TerpCommand.DOWN, num);
     }
 
     /**
